@@ -238,6 +238,36 @@ Je suis un développeur junior spécialisé en **intelligence artificielle** et 
 <table align="center">
   <tr>
     <td width="62%" valign="top">
+      <h3>Développeur Full Stack — Crédit Agricole CIB</h3>
+      <img src="https://img.shields.io/badge/Sept_2026_--_Août_2027-7F3FBF?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Sept 2026 - Août 2027" />
+      <br />
+      <sub>Contrat en alternance · Guyancourt, Île-de-France · Sur site · Environnement agile</sub>
+      <ul>
+        <li><b>Backend</b> — Conception et développement d'<b>APIs RESTful</b> pour l'indexation et la recherche de données, mise en place de pipelines d'ingestion, optimisation de la gestion des logs pour leur ingestion dans <b>Elasticsearch</b>, développement d'agrégations complexes et d'analyses de données, et rédaction des tests unitaires associés</li>
+        <li><b>Frontend</b> — Développement d'interfaces de recherche et de visualisation de données (<b>React</b> + shadcn/ui), intégration des APIs côté front et rédaction des tests unitaires associés</li>
+        <li><b>DevOps &amp; Monitoring</b> — Déploiement et exploitation sur <b>Kubernetes</b> (déploiements, services, ingress, ConfigMaps/Secrets), configuration et maintenance de clusters Elasticsearch, conteneurisation des services (<b>Docker</b>) et intégration dans les pipelines <b>CI/CD</b>, mise en place d'alertes et de tableaux de bord sous <b>Grafana</b> (dont des plugins personnalisés), et supervision de la santé des pods et des ressources cluster</li>
+        <li><b>Sécurité &amp; obsolescence</b> — Traitement de l'obsolescence des composants applicatifs, correction des failles de sécurité et traitement des remontées des outils d'analyse</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+        <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white" alt="Kong API" />
+        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=gitlab&logoColor=white" alt="CI/CD" />
+        <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" />
+      </p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" width="280" alt="Développement full-stack animé" />
+    </td>
+  </tr>
+  <tr>
+    <td width="62%" valign="top">
       <h3>Stagiaire Chez LIA (Laboratoire Informatique Avignon)</h3>
       <img src="https://img.shields.io/badge/Mai_2025_--_Juin_2025-7F3FBF?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Mai 2025 - Juin 2025" />
       <ul>
